@@ -32,19 +32,18 @@ Monitor your [Journiv](https://www.journiv.com) account and selected journals in
 
 ## Installation
 
-### Marketplace / HACS
+### HACS
 
-Journiv is awaiting inclusion in the default Marketplace catalogue. Until then, add it as a custom repository:
+Journiv is available in the default HACS store.
 
-1. Open **Marketplace** in Home Assistant.
-2. Open the three-dot menu and select **Custom repositories**.
-3. Enter `https://github.com/aled2305/ha-journiv`.
-4. Select **Integration** as the category and add the repository.
-5. Search for **Journiv** and select **Install**.
-6. Restart Home Assistant.
-7. Go to **Settings** > **Devices & services** > **Add integration** and search for **Journiv**.
+[![Open Journiv in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=aled2305&repository=ha-journiv)
 
-After installation, future releases can be installed normally through Marketplace.
+1. Open **HACS** in Home Assistant.
+2. Search for **Journiv** and download the integration.
+3. Restart Home Assistant.
+4. Go to **Settings** > **Devices & services** > **Add integration** and search for **Journiv**.
+
+Future releases can be installed through HACS.
 
 ### Manual installation
 
